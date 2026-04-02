@@ -1,0 +1,61 @@
+/* ================= DARK MODE ================= */
+body.dark {
+    background: #000000;
+}
+
+/* CONTAINER */
+body.dark .container,
+body.dark .box {
+    background: rgba(0,0,0,0.6);
+}
+
+/* TEXT */
+body.dark {
+    color: #eee;
+}
+
+/* INPUT */
+body.dark input,
+body.dark select {
+    background: #333;
+    color: white;
+}
+
+/* BUTTON */
+body.dark button {
+    background: linear-gradient(45deg, #434343, #000000);
+}
+
+body.dark button:hover {
+    background: linear-gradient(45deg, #000000, #434343);
+}
+
+/* TASK LIST */
+body.dark li {
+    background: #2a2a2a;
+    color: white;
+}
+
+/* OVERDUE */
+body.dark .overdue {
+    background: #5a0000;
+}
+
+/* CARD */
+body.dark .card {
+    background: rgba(255,255,255,0.05);
+}
+
+/* PROGRESS */
+body.dark #progress {
+    background: #444;
+}
+
+body.dark #bar {
+    background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+}
+
+/* SCROLL */
+body.dark::-webkit-scrollbar-thumb {
+    background: #555;
+}

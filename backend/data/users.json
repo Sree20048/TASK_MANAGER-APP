@@ -1,0 +1,26 @@
+{
+  "test@example.com": {
+    "id": "1775105142617",
+    "name": "Test User",
+    "password": "$2b$10$afIy3cmHSDA6wnlMrjv1buCGZ/wRoxy7DY29MBYcvqXhsEVyApSWm",
+    "createdAt": "2026-04-02T04:45:42.618Z"
+  },
+  "duke@gmail.com": {
+    "id": "1775105252303",
+    "name": "duke",
+    "password": "$2b$10$b4KgLSLFBbfpQdXGxrf5V./A/am/U2mtpn6a.fb30gVEV.qSDlRHO",
+    "createdAt": "2026-04-02T04:47:32.303Z"
+  },
+  "anu@gmail.com": {
+    "id": "1775107892852",
+    "name": "anu",
+    "password": "$2b$10$gyS7mKa9ygvM7Y47eZf8XeLIl2neVv8gK9BaSliKwbRxR7uoSnUEm",
+    "createdAt": "2026-04-02T05:31:32.854Z"
+  },
+  "john@gmail.com": {
+    "id": "1775108309727",
+    "name": "john",
+    "password": "$2b$10$UuD1w3Ec4g7kAlQcB04hzuOButadu3MlBSKu2L2vyMHSU9friNPmu",
+    "createdAt": "2026-04-02T05:38:29.727Z"
+  }
+}
